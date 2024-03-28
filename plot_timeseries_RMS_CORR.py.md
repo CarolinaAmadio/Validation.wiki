@@ -1,20 +1,22 @@
-Name file:  plot_timeseries_RMS_CORR.py
+**Name file:**  plot_timeseries_RMS_CORR.py
 
-Action: Create a table with time[daily/monthly/seasonal..]-basins[16+2 in the Med] averaged statistics [RMS, Bias..]
+**Action:** Create a table with time[daily/monthly/seasonal..]-basins[16+2 in the Med] averaged statistics [RMS, Bias..]
 
-Inputs: export_data_ScMYValidation_plan_open_sea_STD_CORR.pkl
+**Inputs:** export_data_ScMYValidation_plan_open_sea_STD_CORR.pkl
 
-Outputs: FMA_JJA_table4.1_chla.csv [rows: Sub-basins Columns [eg]: FMA_JJA_table4.1_chla.csv]
+**Outputs:** FMA_JJA_table4.1_chla.csv [rows: Sub-basins Columns [eg]: FMA_JJA_table4.1_chla.csv]
 
-Command:
+**Command:**
 
 OUTBARPLOT=$OUTDIR/BARPLOT/
 python plot_timeseries_RMS_CORR.py -i $OUTFIG/export_data_ScMYValidation_plan_open_sea_STD_CORR.pkl -o $OUTBARPLOT -r $RUN
 
-Example: 
+**Example:** 
 python plot_timeseries_RMS_CORR.py -i /g100_scratch/userexternal/camadio0/PPCON/VALIDAZIONE_RUNs/FIGURE/DA_SATFLOAT_ppcon//SATELLITE//Fig4.3//export_data_ScMYValidation_plan_open_sea_STD_CORR.pkl -o /g100_scratch/userexternal/camadio0/PPCON/VALIDAZIONE_RUNs/FIGURE/DA_SATFLOAT_ppcon//SATELLITE//BARPLOT/ -r DA_SATFLOAT_ppcon/
 
-Figure:
+***
+
+**Figure:**
 
 ![Screen Shot 2024-03-28 at 14 50 05](https://github.com/CarolinaAmadio/Validation/assets/33064803/c7e8ca39-8d3c-4806-96ae-255be45002bd)
 
