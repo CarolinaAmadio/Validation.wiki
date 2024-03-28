@@ -1,9 +1,7 @@
-**Calculating Chl or Kd statistics on matchups of Model and Satellite, including RMS and BIAS.**
+**Name file:**  ScMYvalidation_plan.py
 
-## ****Results are computed and stored in a pickle file provided as an argument.****
-
-
-
+**Action:**     Calculating Chl or Kd statistics on matchups of Model and Satellite, including RMS and BIAS
+   
 **Inputs from bash:**
 
 * SAT_WEEKLY_DIR: Directory containing validation files that are weekly averaged (refer to Amadio et al., 2023 for details).
@@ -18,11 +16,7 @@
 * Timestart='20190101'
 * Time__end='20200101'
 
-**Command:**
-
-python ScMYvalidation_plan.py -s $SAT_WEEKLY_DIR -i $INPUT_AGGR_DIR -m $MASKFILE -c open_sea -o $OUTFIG/export_data_ScMYValidation_plan_open_sea_STD_CORR.pkl -l 10 -v chl
-
-**Output shape and contents : export_data_ScMYValidation_plan_open_sea_STD_CORR.pkl**
+**Output shape and contents : pikle file  export_data_ScMYValidation_plan_open_sea_STD_CORR.pkl**
 
 * LIST[0]=model_TL.Timelist                                  [Time_days]
 * LIST[1]=BGC_CLASS4_CHL_**RMS**_SURF_BASIN.                 [Time_days; sub-basins]
@@ -34,6 +28,8 @@ python ScMYvalidation_plan.py -s $SAT_WEEKLY_DIR -i $INPUT_AGGR_DIR -m $MASKFILE
 * LIST[7]=MODEL__**STD**                                     [Time_days; sub-basins]
 * LIST[8]=SAT____**STD**                                     [Time_days; sub-basins]
 * LIST[9]=BGC_CLASS4_CHL_**CORR_**SURF_BASIN                 [Time_days; sub-basins]
+
+**Command:** python ScMYvalidation_plan.py -s $SAT_WEEKLY_DIR -i $INPUT_AGGR_DIR -m $MASKFILE -c open_sea -o $OUTFIG/export_data_ScMYValidation_plan_open_sea_STD_CORR.pkl -l 10 -v chl 
 
 **Example:**
 
