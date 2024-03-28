@@ -1,5 +1,4 @@
-**Name file:**  ScMYvalidation_plan.py
-
+**Name file:**  [ScMYvalidation_plan.py](https://github.com/CarolinaAmadio/Validation/wiki/Validation_SATELLITE)
 **Action:**     Calculating Chl or Kd statistics on matchups of Model and Satellite, including RMS and BIAS
    
 **Inputs from bash:**
