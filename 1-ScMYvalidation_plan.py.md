@@ -7,7 +7,7 @@
 **Inputs from bash:**
 
 * SAT_WEEKLY_DIR: Directory containing validation files that are weekly averaged (refer to Amadio et al., 2023 for details).
-* INPUT_AGGR_DIR: Directory for input aggregation.
+* INPUT_AGGR_DIR: Directory for input aggregation [$run/POSTPROC/AVE_FREQ1/TMP].
 * MASKFILE: Path to the mask file.
 * OUTFIG/export_data_ScMYValidation_plan_open_sea_STD_CORR.pkl: Output file path for exporting data.
 * -l 10: (Optional) Level of significance.
