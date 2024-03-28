@@ -5,5 +5,5 @@ before launching this script we need to fill the inputs inside.
 Scripts are:
 
 1. ScMYvalidation_plan.py
-2. python plot_timeseries_RMS_CORR.py
+2. plot_timeseries_RMS_CORR.py
 
