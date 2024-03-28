@@ -5,9 +5,9 @@
 **Inputs:**  input files: AVE_FREQ_1/TMP  name_var: ppn operaton: integral/avg mask: /meshmask.nc outdir: Fig4.7refScale/$SEASON 
                           file info: Plotlist_bio.xml datestart 20190101 date_end 20200101 season WINTER run_name $RUN
 
-**Outputs:**  1) a Map.png 2) a map_*.nc file 3) a csv 
+**Outputs:**  1) a Map.png 2) a map_*.nc file 3) a csv. File *nc and *csv serves to skip the computation of the integral if we will run the script more than 1 time and to eventually run the file to plot the contour diff between 2 figures 
 
-**Command:**
+**Command:** python averager_and_plot_map_ppn_refScale_seas_FMA_JJA.py -i $INPUT_AGGR_DIR  -v ppn  -t integral -m $MASKFILE -o $OUTDIR/Fig4.7refScale/$STAGIONE -l Plotlist_bio.xml -s $DATESTART -e $DATEEND -seas $STAGIONE -run $RUN
 
 **Example:** 
 
