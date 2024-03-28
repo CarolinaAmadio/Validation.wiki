@@ -14,7 +14,7 @@ python plot_timeseries_RMS_CORR.py -i $OUTFIG/export_data_ScMYValidation_plan_op
 Example: 
 python plot_timeseries_RMS_CORR.py -i /g100_scratch/userexternal/camadio0/PPCON/VALIDAZIONE_RUNs/FIGURE/DA_SATFLOAT_ppcon//SATELLITE//Fig4.3//export_data_ScMYValidation_plan_open_sea_STD_CORR.pkl -o /g100_scratch/userexternal/camadio0/PPCON/VALIDAZIONE_RUNs/FIGURE/DA_SATFLOAT_ppcon//SATELLITE//BARPLOT/ -r DA_SATFLOAT_ppcon/
 
-Figure
+Figure:
 
-![Screen Shot 2024-03-28 at 14 46 36](https://github.com/CarolinaAmadio/Validation/assets/33064803/a33e666c-ae7d-4b14-8c2e-ef580b42c2ff)
+![Screen Shot 2024-03-28 at 14 50 05](https://github.com/CarolinaAmadio/Validation/assets/33064803/c7e8ca39-8d3c-4806-96ae-255be45002bd)
 
