@@ -1,4 +1,4 @@
-VALIDAZIONE_SATELLITE
+Validation_SATELLITE
 
 The main procedure is described in a file called qualification_SATELLITE.sh 
 before launching this script we need to fill the inputs inside.
