@@ -29,13 +29,15 @@
 * LIST[8]=SAT____**STD**                                     [Time_days; sub-basins]
 * LIST[9]=BGC_CLASS4_CHL_**CORR_**SURF_BASIN                 [Time_days; sub-basins]
 
-**Command:** python ScMYvalidation_plan.py -s $SAT_WEEKLY_DIR -i $INPUT_AGGR_DIR -m $MASKFILE -c open_sea -o $OUTFIG/export_data_ScMYValidation_plan_open_sea_STD_CORR.pkl -l 10 -v chl 
+**Command:** 
+`python ScMYvalidation_plan.py -s $SAT_WEEKLY_DIR -i $INPUT_AGGR_DIR -m $MASKFILE -c open_sea -o $OUTFIG/export_data_ScMYValidation_plan_open_sea_STD_CORR.pkl -l 10 -v chl`
+ 
 
 **Example:**
 
 Here's an example command:
 
-python ScMYvalidation_plan.py -s /g100_work/OGS_devC/Benchmark/SETUP/POSTPROC/SAT/CHL/WEEKLY_4_24/ -i /g100_scratch/userexternal/camadio0/PPCON/DA_SATFLOAT_ppcon/wrkdir/POSTPROC/output/AVE_FREQ_1/TMP/ -m /g100_work/OGS_devC/Benchmark/SETUP/PREPROC/MASK/meshmask.nc -c open_sea -o /g100_scratch/userexternal/camadio0/PPCON/VALIDAZIONE_RUNs/FIGURE/DA_SATFLOAT_ppcon//SATELLITE//Fig4.3//export_data_ScMYValidation_plan_open_sea_STD_CORR.pkl -l 10 -v chl
+`python ScMYvalidation_plan.py -s /g100_work/OGS_devC/Benchmark/SETUP/POSTPROC/SAT/CHL/WEEKLY_4_24/ -i /g100_scratch/userexternal/camadio0/PPCON/DA_SATFLOAT_ppcon/wrkdir/POSTPROC/output/AVE_FREQ_1/TMP/ -m /g100_work/OGS_devC/Benchmark/SETUP/PREPROC/MASK/meshmask.nc -c open_sea -o /g100_scratch/userexternal/camadio0/PPCON/VALIDAZIONE_RUNs/FIGURE/DA_SATFLOAT_ppcon//SATELLITE//Fig4.3//export_data_ScMYValidation_plan_open_sea_STD_CORR.pkl -l 10 -v chl`
 
 This command runs the ScMYvalidation_plan.py script with the following parameters:
 
