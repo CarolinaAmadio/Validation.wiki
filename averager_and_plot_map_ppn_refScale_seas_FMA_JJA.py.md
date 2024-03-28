@@ -1,7 +1,14 @@
 **Name file:** [averager_and_plot_map_ppn_refScale_seas_FMA_JJA.py](https://github.com/CarolinaAmadio/Validation/wiki/Validation_SATELLITE)   
-**Action:**  
-**Inputs:**  
+
+**Action:**  Create a seasonal map of the ppn integrated 0-200m in the Med Sea
+
+**Inputs:**  input files: AVE_FREQ_1/TMP  name_var: ppn operaton: integral mask: /meshmask.nc outdir: Fig4.7refScale/$SEASON 
+                          file info: Plotlist_bio.xml datestart 20190101 date_end 20200101 season WINTER
+
 **Outputs:**  
+
 **Command:**
+
 **Example:** 
-**Figure:**
+
+python averager_and_plot_map_ppn_refScale_seas_FMA_JJA.py -i /g100_scratch/userexternal/camadio0/PPCON/DA_SATFLOAT_ppcon/wrkdir/POSTPROC/output/AVE_FREQ_1/TMP/ -v ppn -t integral -m /g100_work/OGS_devC/Benchmark/SETUP/PREPROC/MASK/meshmask.nc -o /g100_scratch/userexternal/camadio0/PPCON/VALIDAZIONE_RUNs/FIGURE/DA_SATFLOAT_ppcon//SATELLITE//Fig4.7refScale/WINTER -l Plotlist_bio.xml -s 20190101 -e 20200101 -seas WINTER
