@@ -1,4 +1,4 @@
-[VALIDAZIONE_SATELLITE](https://github.com/CarolinaAmadio/Validation/tree/main/VALIDAZIONE_SATELLITE)
+VALIDAZIONE_SATELLITE
 
 The main procedure is described in a file called qualification_SATELLITE.sh 
 before launching this script we need to fill the inputs inside.
