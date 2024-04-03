@@ -6,4 +6,6 @@ The Python files are numbered for convenience. To start the procedure, it's nece
 
 * 0_mapfloats_assimilated.py
 
-* 1_map_floats_assimilated_MULTI_PSEUDO.py
+* 1_map_floats_assimilated_o2_chla_n3n_recn3n.py
+
+* 2_map_floats_assimilated_o2.py 
