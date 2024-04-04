@@ -27,6 +27,8 @@ jobProfiler.sh      PROFILES      PUNTI       TMP
 
 **Command:**
 
+python profiler.py
+
 **Example:** 
 RUN="/PPCON/DA_SATFLOAT_ppcon"
 INPUTDIR="/g100_scratch/userexternal/camadio0/" + RUN + "/wrkdir/POSTPROC/output/AVE_FREQ_1/TMP"
@@ -34,4 +36,6 @@ BASEDIR='/g100_scratch/userexternal/camadio0/' + RUN + '/wrkdir/PROFILATORE_FLOA
 DATESTART = '20190101'
 DATE__END = '20200101'
 
- 
+**Detailed description**
+
+The profiler.py file facilitates the matchup between model output (analysis or background) and observations. It creates a directory containing the PROFILES, PUNTI, and TMP files. The results of this execution need to be imported into subsequent validation scripts.
