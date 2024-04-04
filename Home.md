@@ -6,6 +6,6 @@ The validation package is organized into subfolders for each instrument:
 
 1. [Validation_SATELLITE](https://github.com/CarolinaAmadio/Validation/wiki/Validation_SATELLITE) with respect to SATELLITE products
 2. [FLOAT_AVAILABILITY](https://github.com/CarolinaAmadio/Validation/wiki/FLOAT_AVAILABILITY) of profiles
-3. Validation with respect to BGC-Argo products
+3. VALIDATION_FLOATS
 4. Comparison between different RUNS
 
