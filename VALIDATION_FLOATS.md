@@ -1,0 +1,23 @@
+[**VALIDATION_FLOATS**](https://github.com/CarolinaAmadio/Validation/wiki)
+
+The main procedure is outlined in a file named qualification_FLOATS.sh. 
+Prior to executing qualification_FLOATS.sh, it is essential to perform the matchup with the profiler.py file. 
+
+**Procedure is:**
+1) run profiler.py for "PROFILAZIONE" with the AVE and BACKGROUND
+2) run qualification_FLOATS.sh
+
+Script launched from the qualification_FLOATS.sh are:
+1)
+2)
+3)
+
+
+
+
+
+
+
+
+
+
