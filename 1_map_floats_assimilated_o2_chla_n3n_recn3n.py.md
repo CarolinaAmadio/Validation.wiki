@@ -1,5 +1,5 @@
 
-**Name file:**   [1_map_floats_assimilated_o2_chla_n3n_recn3n](https://github.com/CarolinaAmadio/Validation/wiki/FLOAT_AVAILABILITY).py
+**Name file:**   [1_map_floats_assimilated_o2_chla_n3n_recn3n](https://github.com/CarolinaAmadio/Validation/wiki/FLOAT_AVAILABILITY)
 
 **Action:**  This script generates a map of the Mediterranean Sea, displaying the positions of assimilated BGC-Argo floats for the assimilated variables.
 
