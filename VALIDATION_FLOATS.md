@@ -9,9 +9,14 @@ Prior to executing qualification_FLOATS.sh, it is essential to perform the match
 2) run qualification_FLOATS.sh
 
 Script launched from the qualification_FLOATS.sh are:
-1)
-2)
-3)
+1. biofloats_ms_Macro.py
+
+2. biofloats_ms_plotter_Macro_yrly.py
+
+
+3. biofloats_ms_plotter_macro_seas.py
+
+
 
 
 
